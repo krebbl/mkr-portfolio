@@ -44,7 +44,7 @@ function Project({
                 {technologies.map((name) => (
                     <li key={name} className='leading-relaxed flex items-start'>
                         <FontAwesomeIcon icon={faCircleCheck} color={"#C91041"}
-                                         className={"mr-2 mt-1"}/>
+                                         className={"mr-2 mt-1 max-h-1"}/>
                         {name}
                     </li>
                 ))}

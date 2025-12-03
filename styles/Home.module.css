@@ -108,6 +108,12 @@
   margin-left: 0.5rem;
 }
 
+.about-me {
+    p {
+        margin-bottom: 1rem;
+    }
+}
+
 @media (max-width: 600px) {
   .grid {
     width: 100%;

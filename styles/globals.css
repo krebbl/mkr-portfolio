@@ -22,3 +22,15 @@
         @apply text-2xl sm:text-3xl
     }
 }
+
+p {
+    img {
+        display: inline-block;
+    }
+}
+
+.about-me {
+    p {
+        @apply mb-4;
+    }
+}
