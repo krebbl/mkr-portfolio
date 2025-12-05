@@ -1,4 +1,5 @@
 import '../styles/globals.css'
+
 import StoryblokProvider from "../components/StoryblokProvider";
 import Navbar from "../components/Navbar";
 
