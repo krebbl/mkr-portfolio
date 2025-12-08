@@ -1,4 +1,4 @@
-FROM node:16-alpine
+FROM node:25-alpine
 
 ARG STORYBLOK_ACCESS_TOKEN=""
 
