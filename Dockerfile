@@ -1,5 +1,7 @@
 FROM node:16-alpine
 
+ARG STORYBLOK_ACCESS_TOKEN=""
+
 WORKDIR /app
 
 COPY package.json yarn.lock ./
@@ -9,6 +11,8 @@ RUN yarn
 COPY . ./
 
 EXPOSE 8080
+
+ENV NEXT_PUBLIC_STORYBLOK_CONTENT_API_ACCESS_TOKEN=${STORYBLOK_ACCESS_TOKEN}
 
 RUN yarn build
 

@@ -3,6 +3,8 @@ services:
   homepage:
     build:
       context: .
+      args:
+        STORYBLOK_ACCESS_TOKEN: ${STORYBLOK_ACCESS_TOKEN}
     networks:
       - nginx # add the nginx network
     expose:
