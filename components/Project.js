@@ -17,7 +17,7 @@ export default function Project({
         alignment} = blok;
     const alignmentClass = alignment === 'left' ? 'order-1' : '';
     const companyText = companyLink ?
-        <a href={companyLink} className={""}>@{company}</a> : `@${company}`;
+        <a href={companyLink.url} className={""}>@{company}</a> : `@${company}`;
     return (<div className={`full-w mx-auto py-20 md:grid md:grid-cols-2 gap-10`}>
         <div className={`text-center ${alignmentClass} pb-10`}
              style={{lineHeight: 0}}>
