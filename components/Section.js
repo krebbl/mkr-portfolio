@@ -2,7 +2,6 @@ import {StoryblokServerComponent} from "@storyblok/react/rsc";
 
 
 export default function Section({blok}) {
-    console.log(blok)
     return (<div
         className="max-w-[1240px] w-full mx-auto px-4 py-20">
         <a name="projects"/>

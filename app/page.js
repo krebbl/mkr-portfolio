@@ -3,7 +3,6 @@ import {StoryblokStory} from "@storyblok/react/rsc";
 
 export default async function Page() {
     const { data } = await fetchData();
-    console.log(data.story)
     return <div className="home">
         <StoryblokStory story={data.story} />
     </div>

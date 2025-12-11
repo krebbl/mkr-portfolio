@@ -1,7 +1,6 @@
 import {StoryblokRichText} from "@storyblok/react";
 
 export default function Contact({blok}) {
-    console.log(blok)
     return (<div className="max-w-[1024px] w-full mx-auto py-10 px-4">
         <a name={"contact"} />
         <div className={`full-w mx-auto py-10 md:grid md:grid-cols-2 md:gap-10 items-center text-center`}>
