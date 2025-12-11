@@ -9,7 +9,9 @@ export default async function Page() {
     </div>
 }
 
+const VERSION = process.env.NEXT_PUBLIC_STORYBLOK_CONTENT_VERSION || 'published';
+
 export async function fetchData() {
     const storyblokApi = getStoryblokApi();
-    return await storyblokApi.get(`cdn/stories/home`, { version: 'draft' });
+    return await storyblokApi.get(`cdn/stories/home`, { version: VERSION });
 }
